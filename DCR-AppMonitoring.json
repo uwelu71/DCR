@@ -1,0 +1,58 @@
+{
+    "apiVersion": "2023-03-11",
+    "id": "/subscriptions/c5365ae4-76ab-4929-907e-49d8456be106/resourceGroups/rg-management/providers/Microsoft.Insights/dataCollectionRules/DCR-AppMonitoring",
+    "name": "DCR-AppMonitoring",
+    "type": "microsoft.insights/datacollectionrules",
+    "kind": "Windows",
+    "location": "eastus",
+    "tags": {},
+    "properties": {
+        "immutableId": "dcr-500df7e64bee4fc28af2cf47066c4e48",
+        "streamDeclarations": {},
+        "dataSources": {
+            "windowsEventLogs": [
+                {
+                    "streams": [
+                        "Microsoft-Event"
+                    ],
+                    "xPathQueries": [
+                        "Application!*[System[(Level=1 or Level=2 or Level=3 or Level=4 or Level=0 or Level=5)]]",
+                        "System!*[System[(Level=1 or Level=2 or Level=3 or Level=4 or Level=0 or Level=5)]]"
+                    ],
+                    "name": "eventLogsDataSource"
+                }
+            ]
+        },
+        "destinations": {
+            "logAnalytics": [
+                {
+                    "workspaceResourceId": "/subscriptions/c5365ae4-76ab-4929-907e-49d8456be106/resourceGroups/rg-management/providers/Microsoft.OperationalInsights/workspaces/law-VmMonitor",
+                    "workspaceId": "210dafd3-e74c-4ce4-a4cc-cae6a041efaf",
+                    "name": "la-535906578"
+                }
+            ]
+        },
+        "dataFlows": [
+            {
+                "streams": [
+                    "Microsoft-Event"
+                ],
+                "destinations": [
+                    "la-535906578"
+                ],
+                "transformKql": "source",
+                "outputStream": "Microsoft-Event"
+            }
+        ],
+        "provisioningState": "Succeeded"
+    },
+    "systemData": {
+        "createdBy": "admin@uludemo.de",
+        "createdByType": "User",
+        "createdAt": "2025-12-06T16:53:11.2272716Z",
+        "lastModifiedBy": "admin@uludemo.de",
+        "lastModifiedByType": "User",
+        "lastModifiedAt": "2025-12-06T16:53:11.2272716Z"
+    },
+    "etag": "\"420574f9-0000-0100-0000-69345f790000\""
+}

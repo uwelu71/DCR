@@ -1,0 +1,94 @@
+{
+    "apiVersion": "2023-03-11",
+    "id": "/subscriptions/c5365ae4-76ab-4929-907e-49d8456be106/resourceGroups/rg-security/providers/Microsoft.Insights/dataCollectionRules/CEF-DataIngestion",
+    "name": "CEF-DataIngestion",
+    "type": "microsoft.insights/datacollectionrules",
+    "kind": "Linux",
+    "location": "eastus",
+    "tags": {
+        "createdBy": "Sentinel"
+    },
+    "properties": {
+        "immutableId": "dcr-bca6f51e44ea43e287eba02bef7e302d",
+        "dataSources": {
+            "syslog": [
+                {
+                    "streams": [
+                        "Microsoft-CommonSecurityLog"
+                    ],
+                    "facilityNames": [
+                        "alert",
+                        "audit",
+                        "auth",
+                        "authpriv",
+                        "cron",
+                        "daemon",
+                        "clock",
+                        "ftp",
+                        "kern",
+                        "local0",
+                        "local1",
+                        "local2",
+                        "local3",
+                        "local4",
+                        "local5",
+                        "local6",
+                        "local7",
+                        "lpr",
+                        "mail",
+                        "news",
+                        "ntp",
+                        "syslog",
+                        "user",
+                        "uucp"
+                    ],
+                    "logLevels": [
+                        "*"
+                    ],
+                    "name": "sysLogsDataSource-1685860449"
+                },
+                {
+                    "streams": [
+                        "Microsoft-CommonSecurityLog"
+                    ],
+                    "facilityNames": [
+                        "nopri"
+                    ],
+                    "logLevels": [
+                        "Emergency"
+                    ],
+                    "name": "sysLogsDataSource-1697966155"
+                }
+            ]
+        },
+        "destinations": {
+            "logAnalytics": [
+                {
+                    "workspaceResourceId": "/subscriptions/c5365ae4-76ab-4929-907e-49d8456be106/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/law-sentinel01",
+                    "workspaceId": "4a74eba1-ac60-4aa4-ae14-b4c06cbfd660",
+                    "name": "DataCollectionEvent"
+                }
+            ]
+        },
+        "dataFlows": [
+            {
+                "streams": [
+                    "Microsoft-CommonSecurityLog"
+                ],
+                "destinations": [
+                    "DataCollectionEvent"
+                ]
+            }
+        ],
+        "provisioningState": "Succeeded"
+    },
+    "systemData": {
+        "createdBy": "admin@uludemo.de",
+        "createdByType": "User",
+        "createdAt": "2025-10-14T12:12:53.2602622Z",
+        "lastModifiedBy": "admin@uludemo.de",
+        "lastModifiedByType": "User",
+        "lastModifiedAt": "2025-10-14T13:22:23.5386955Z"
+    },
+    "etag": "\"dc00f592-0000-0100-0000-68ee4e900000\""
+}

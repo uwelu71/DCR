@@ -1,0 +1,59 @@
+{
+    "apiVersion": "2023-03-11",
+    "id": "/subscriptions/c5365ae4-76ab-4929-907e-49d8456be106/resourceGroups/rg-security/providers/Microsoft.Insights/dataCollectionRules/DCR_WSE",
+    "name": "DCR_WSE",
+    "type": "microsoft.insights/datacollectionrules",
+    "kind": "Windows",
+    "location": "eastus",
+    "tags": {
+        "createdBy": "Sentinel"
+    },
+    "properties": {
+        "immutableId": "dcr-01a12ef0afd6451ebcb71ec7fb0b5790",
+        "dataSources": {
+            "windowsEventLogs": [
+                {
+                    "streams": [
+                        "Microsoft-SecurityEvent"
+                    ],
+                    "xPathQueries": [
+                        "Security!*",
+                        "Microsoft-Windows-AppLocker/EXE and DLL!*",
+                        "Microsoft-Windows-AppLocker/MSI and Script!*"
+                    ],
+                    "name": "eventLogsDataSource"
+                }
+            ]
+        },
+        "destinations": {
+            "logAnalytics": [
+                {
+                    "workspaceResourceId": "/subscriptions/c5365ae4-76ab-4929-907e-49d8456be106/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/law-sentinel01",
+                    "workspaceId": "4a74eba1-ac60-4aa4-ae14-b4c06cbfd660",
+                    "name": "DataCollectionEvent"
+                }
+            ]
+        },
+        "dataFlows": [
+            {
+                "streams": [
+                    "Microsoft-SecurityEvent"
+                ],
+                "destinations": [
+                    "DataCollectionEvent"
+                ],
+                "outputStream": "Custom-SecurityEventDL_CL"
+            }
+        ],
+        "provisioningState": "Succeeded"
+    },
+    "systemData": {
+        "createdBy": "admin@uludemo.de",
+        "createdByType": "User",
+        "createdAt": "2025-10-15T13:27:00.3363321Z",
+        "lastModifiedBy": "admin@uludemo.de",
+        "lastModifiedByType": "User",
+        "lastModifiedAt": "2025-10-15T18:41:10.7886678Z"
+    },
+    "etag": "\"f7004f7f-0000-0100-0000-68efeac80000\""
+}

@@ -1,0 +1,267 @@
+{
+    "apiVersion": "2023-03-11",
+    "id": "/subscriptions/c5365ae4-76ab-4929-907e-49d8456be106/resourceGroups/rg-security/providers/Microsoft.Insights/dataCollectionRules/DCR-Data_Lake_Ingestion",
+    "name": "DCR-Data_Lake_Ingestion",
+    "type": "microsoft.insights/datacollectionrules",
+    "kind": "WorkspaceTransforms",
+    "location": "eastus",
+    "properties": {
+        "immutableId": "dcr-4bc4edf50e60427ebd70170b2a520deb",
+        "dataSources": {},
+        "destinations": {
+            "logAnalytics": [
+                {
+                    "workspaceResourceId": "/subscriptions/c5365ae4-76ab-4929-907e-49d8456be106/resourceGroups/rg-security/providers/microsoft.operationalinsights/workspaces/law-sentinel01",
+                    "workspaceId": "4a74eba1-ac60-4aa4-ae14-b4c06cbfd660",
+                    "name": "4a74eba1ac604aa4ae14b4c06cbfd660"
+                }
+            ]
+        },
+        "dataFlows": [
+            {
+                "streams": [
+                    "Microsoft-Table-DeviceFileCertificateInfo"
+                ],
+                "destinations": [
+                    "4a74eba1ac604aa4ae14b4c06cbfd660"
+                ],
+                "outputStream": "Custom-DeviceFileCertificateInfoDL_CL"
+            },
+            {
+                "streams": [
+                    "Microsoft-Table-DeviceFileEvents"
+                ],
+                "destinations": [
+                    "4a74eba1ac604aa4ae14b4c06cbfd660"
+                ],
+                "outputStream": "Custom-DeviceFileEventsDL_CL"
+            },
+            {
+                "streams": [
+                    "Microsoft-Table-DeviceImageLoadEvents"
+                ],
+                "destinations": [
+                    "4a74eba1ac604aa4ae14b4c06cbfd660"
+                ],
+                "outputStream": "Custom-DeviceImageLoadEventsDL_CL"
+            },
+            {
+                "streams": [
+                    "Microsoft-Table-DeviceInfo"
+                ],
+                "destinations": [
+                    "4a74eba1ac604aa4ae14b4c06cbfd660"
+                ],
+                "outputStream": "Custom-DeviceInfoDL_CL"
+            },
+            {
+                "streams": [
+                    "Microsoft-Table-DeviceLogonEvents"
+                ],
+                "destinations": [
+                    "4a74eba1ac604aa4ae14b4c06cbfd660"
+                ],
+                "outputStream": "Custom-DeviceLogonEventsDL_CL"
+            },
+            {
+                "streams": [
+                    "Microsoft-Table-DeviceNetworkEvents"
+                ],
+                "destinations": [
+                    "4a74eba1ac604aa4ae14b4c06cbfd660"
+                ],
+                "outputStream": "Custom-DeviceNetworkEventsDL_CL"
+            },
+            {
+                "streams": [
+                    "Microsoft-Table-DeviceProcessEvents"
+                ],
+                "destinations": [
+                    "4a74eba1ac604aa4ae14b4c06cbfd660"
+                ],
+                "outputStream": "Custom-DeviceProcessEventsDL_CL"
+            },
+            {
+                "streams": [
+                    "Microsoft-Table-DeviceRegistryEvents"
+                ],
+                "destinations": [
+                    "4a74eba1ac604aa4ae14b4c06cbfd660"
+                ],
+                "outputStream": "Custom-DeviceRegistryEventsDL_CL"
+            },
+            {
+                "streams": [
+                    "Microsoft-Table-DeviceEvents"
+                ],
+                "destinations": [
+                    "4a74eba1ac604aa4ae14b4c06cbfd660"
+                ],
+                "outputStream": "Custom-DeviceEventsDL_CL"
+            },
+            {
+                "streams": [
+                    "Microsoft-Table-DeviceNetworkInfo"
+                ],
+                "destinations": [
+                    "4a74eba1ac604aa4ae14b4c06cbfd660"
+                ],
+                "outputStream": "Custom-DeviceNetworkInfoDL_CL"
+            },
+            {
+                "streams": [
+                    "Microsoft-Table-EmailEvents"
+                ],
+                "destinations": [
+                    "4a74eba1ac604aa4ae14b4c06cbfd660"
+                ],
+                "outputStream": "Custom-EmailEventsDL_CL"
+            },
+            {
+                "streams": [
+                    "Microsoft-Table-EmailUrlInfo"
+                ],
+                "destinations": [
+                    "4a74eba1ac604aa4ae14b4c06cbfd660"
+                ],
+                "outputStream": "Custom-EmailUrlInfoDL_CL"
+            },
+            {
+                "streams": [
+                    "Microsoft-Table-EmailAttachmentInfo"
+                ],
+                "destinations": [
+                    "4a74eba1ac604aa4ae14b4c06cbfd660"
+                ],
+                "outputStream": "Custom-EmailAttachmentInfoDL_CL"
+            },
+            {
+                "streams": [
+                    "Microsoft-Table-EmailPostDeliveryEvents"
+                ],
+                "destinations": [
+                    "4a74eba1ac604aa4ae14b4c06cbfd660"
+                ],
+                "outputStream": "Custom-EmailPostDeliveryEventsDL_CL"
+            },
+            {
+                "streams": [
+                    "Microsoft-Table-UrlClickEvents"
+                ],
+                "destinations": [
+                    "4a74eba1ac604aa4ae14b4c06cbfd660"
+                ],
+                "outputStream": "Custom-UrlCLickEventsDL_CL"
+            },
+            {
+                "streams": [
+                    "Microsoft-Table-CloudAppEvents"
+                ],
+                "destinations": [
+                    "4a74eba1ac604aa4ae14b4c06cbfd660"
+                ],
+                "outputStream": "Custom-CloudAppEventsDL_CL"
+            },
+            {
+                "streams": [
+                    "Microsoft-Table-IdentityLogonEvents"
+                ],
+                "destinations": [
+                    "4a74eba1ac604aa4ae14b4c06cbfd660"
+                ],
+                "outputStream": "Custom-IdentityLogonEventsDL_CL"
+            },
+            {
+                "streams": [
+                    "Microsoft-Table-IdentityQueryEvents"
+                ],
+                "destinations": [
+                    "4a74eba1ac604aa4ae14b4c06cbfd660"
+                ],
+                "outputStream": "Custom-IdentityQueryEventsDL_CL"
+            },
+            {
+                "streams": [
+                    "Microsoft-Table-IdentityDirectoryEvents"
+                ],
+                "destinations": [
+                    "4a74eba1ac604aa4ae14b4c06cbfd660"
+                ],
+                "outputStream": "Custom-IdentityDirectoryEventsDL_CL"
+            },
+            {
+                "streams": [
+                    "Microsoft-Table-AADCustomSecurityAttributeAuditLogs"
+                ],
+                "destinations": [
+                    "4a74eba1ac604aa4ae14b4c06cbfd660"
+                ],
+                "outputStream": "Custom-AADCustomSecurityAttributeAuditLogsDL_CL"
+            },
+            {
+                "streams": [
+                    "Microsoft-Table-AADProvisioningLogs"
+                ],
+                "destinations": [
+                    "4a74eba1ac604aa4ae14b4c06cbfd660"
+                ],
+                "outputStream": "Custom-AADProvisioningLogsDL_CL"
+            },
+            {
+                "streams": [
+                    "Microsoft-Table-AADRiskyServicePrincipals"
+                ],
+                "destinations": [
+                    "4a74eba1ac604aa4ae14b4c06cbfd660"
+                ],
+                "outputStream": "Custom-AADRiskyServicePrincipalsDL_CL"
+            },
+            {
+                "streams": [
+                    "Microsoft-Table-AADRiskyUsers"
+                ],
+                "destinations": [
+                    "4a74eba1ac604aa4ae14b4c06cbfd660"
+                ],
+                "outputStream": "Custom-AADRiskyUsersDL_CL"
+            },
+            {
+                "streams": [
+                    "Microsoft-Table-AADServicePrincipalRiskEvents"
+                ],
+                "destinations": [
+                    "4a74eba1ac604aa4ae14b4c06cbfd660"
+                ],
+                "outputStream": "Custom-AADServicePrincipalRiskEventsDL_CL"
+            },
+            {
+                "streams": [
+                    "Microsoft-Table-AADServicePrincipalSignInLogs"
+                ],
+                "destinations": [
+                    "4a74eba1ac604aa4ae14b4c06cbfd660"
+                ],
+                "outputStream": "Custom-AADServicePrincipalSignInLogsDL_CL"
+            },
+            {
+                "streams": [
+                    "Microsoft-Table-AADUserRiskEvents"
+                ],
+                "destinations": [
+                    "4a74eba1ac604aa4ae14b4c06cbfd660"
+                ],
+                "outputStream": "Custom-AADUserRiskEventsDL_CL"
+            }
+        ],
+        "provisioningState": "Succeeded"
+    },
+    "systemData": {
+        "createdBy": "admin@M365DS654418.onmicrosoft.com",
+        "createdByType": "User",
+        "createdAt": "2025-09-24T16:15:05.5339417Z",
+        "lastModifiedBy": "admin@uludemo.de",
+        "lastModifiedByType": "User",
+        "lastModifiedAt": "2025-10-17T11:36:04.1591041Z"
+    },
+    "etag": "\"70012e4b-0000-0100-0000-68f22a280000\""
+}
